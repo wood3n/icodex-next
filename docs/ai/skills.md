@@ -215,6 +215,27 @@ https://github.com/mattpocock/skills/blob/main/skills/engineering/grill-with-doc
 
 ## 前端开发
 
+### modern-web-guidance
+
+Google 官方维护的现代 Web 开发 skills，将 Web 开发专业知识、 100 多个 Web 最佳实践和浏览器兼容性数据编写成了一套 skills，有助于引导编码智能体避开旧版模式，比如避免使用过时的 Web 开发 API 等。包含以下内容：
+
+- 用户体验：视图过渡、CSS `scrollbar-color` 样式以及进入和退出动画。
+- CSS：容器查询、现代色彩空间（例如 `oklch`）、CSS 子网格布局、`text-wrap` 和排版行高修剪。
+- 性能：Interaction to Next Paint (INP) 诊断、用于拆分长任务的 `scheduler.yield`、后台任务调度和图片加载优先级。
+- 表单：自动调整大小的输入字段 (`field-sizing: content`)，以及使用 `:user-invalid` 的准确验证样式。
+- 内置界面组件：直接控制对话框、用于提示信息的 CSS 锚点定位以及 `popover`。
+- 无障碍功能：无障碍错误提示和键盘焦点管理。
+- 内置 AI：使用本地设备端客户端模型（原生语言检测、摘要和翻译 API）。
+- 通行密钥：通行密钥注册、身份验证和管理。
+
+GitHub
+
+https://github.com/googlechrome/modern-web-guidance
+
+官方链接
+
+https://developer.chrome.com/docs/modern-web-guidance/get-started?hl=zh-cn
+
 ### vercel-react-best-practices
 
 Vercel 官方维护的 React / Next.js 最佳实践 Skill，用于指导 AI 在编写、重构和审查 React 代码时自动遵循现代开发规范。
