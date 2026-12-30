@@ -502,6 +502,22 @@ GitHub
 
 https://github.com/mattpocock/skills/blob/main/skills/engineering/code-review/SKILL.md
 
+### open-code-review
+
+阿里巴巴开源的代码 review skills
+
+GitHub：
+
+https://github.com/alibaba/open-code-review
+
+### security-audit
+
+cloudflare 开源的代码库安全扫描 skills
+
+GitHub：
+
+https://github.com/cloudflare/security-audit-skill
+
 ## 文档检索
 
 ### context7
@@ -513,6 +529,14 @@ npx ctx7 setup
 ```
 
 ## 写作
+
+### avoid-ai-writing
+
+避免 AI 味写作
+
+GitHub
+
+https://github.com/conorbronsdon/avoid-ai-writing
 
 ### writing-guidelines
 
@@ -711,3 +735,23 @@ npx skills add https://github.com/anthropics/skills --skill frontend-design
 GitHub
 
 https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md
+
+### apple-design
+
+让 Web 应用不只是视觉上像 Apple，而是在交互体验上也具有 Apple 产品的流畅感。它主要包含 17 个部分，可以归纳为以下几个方向：
+
+|方向|主要内容|解决的问题|
+|---|---|---|
+|响应反馈|点击即时反馈、减少延迟|操作不够灵敏|
+|手势交互|拖拽、滑动、Pointer Events|拖动不跟手|
+|动画物理|Spring、阻尼、速度继承|动画生硬、不自然|
+|动画中断|随时接管、反向操作|动画无法被用户打断|
+|惯性效果|Momentum、速度投射|滑动缺乏真实感|
+|视觉材质|毛玻璃、模糊、层次|界面缺乏空间感|
+|字体排版|字间距、行高、字体适配|排版缺乏精致感|
+|无障碍|Reduced Motion、对比度|忽略用户系统偏好|
+适用于桌面应用，移动端 Web 应用的设计。
+
+官网：
+
+https://aiforui.dev/skills/apple-design
